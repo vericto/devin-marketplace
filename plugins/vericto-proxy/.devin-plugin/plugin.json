@@ -11,8 +11,8 @@
       "Ask the session to call whoami to confirm the database, the limits and that the role cannot write."
     ]
   },
-  "homepage": "https://github.com/vericto/vericto-proxy",
-  "repository": "https://github.com/vericto/vericto-proxy",
+  "homepage": "https://github.com/vericto/proxy",
+  "repository": "https://github.com/vericto/proxy",
   "logo": "logo.svg",
   "keywords": [
     "Databases"
